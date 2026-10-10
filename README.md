@@ -1,8 +1,8 @@
-# Hi 👋, I'm Chetan Maurya
+# Hi, I'm Chetan Maurya
 
-### 🎓 Information Technology Student | Aspiring Software Developer
+### Information Technology Student | Aspiring Software Developer
 
-I'm a information technology student interested in **Software engineering, Web development, Backend systems, and AI-powered applications**.
+I'm a information technology student interested in working with **Software engineering, Web development, Backend systems, and AI-powered applications**.
 
 I enjoy learning by building real-world projects and improving my problem-solving skills through **Data Structures & Algorithms**.
 
@@ -15,7 +15,7 @@ I enjoy learning by building real-world projects and improving my problem-solvin
 * 🐳 Docker & Redis
 * ☁️ Cloud & Deployment
 
-### 🛠️ Technologies
+### Technologies
 
 **Languages**
 
@@ -23,11 +23,23 @@ I enjoy learning by building real-world projects and improving my problem-solvin
 
 **Frontend**
 
-`React` `HTML` `CSS` `Tailwind CSS`
+`React` `Next` `HTML5` `CSS3` `Tailwind CSS`
 
 **Backend**
 
-`Node.js` `Express.js` `MongoDB` `Redis`
+`Node.js` `Express.js`  `Rest API`
+
+**Databases**
+
+`MongoDB` `Redis` `MySQL`
+
+**Version Control**
+
+`Git` `Github`
+
+**DevOps & Deployment**
+
+`Docker` `AWS`
 
 **AI / LLM**
 
@@ -36,9 +48,10 @@ I enjoy learning by building real-world projects and improving my problem-solvin
 ### 📌 What I'm Working On
 
 * Building full-stack applications
-* Exploring AI-powered applications and agents
+* Exploring decision making AI-powered applications and agents
 * Learning backend architecture and scalability
 * Practicing DSA and competitive programming
+* Building Autonoums Agents
 
 ### 📊 GitHub
 
