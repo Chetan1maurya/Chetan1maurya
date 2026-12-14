@@ -6,13 +6,13 @@ I'm a information technology student interested in working with **Software engin
 
 I enjoy learning by building real-world projects and improving my problem-solving skills through **Data Structures & Algorithms**.
 
-### 🚀 Currently Learning
+### 🚀 Working with:
 
 * 🌐 MERN Stack
 * 🤖 AI Agents & LLM Applications
 * 🧠 Data Structures & Algorithms
 * ⚙️ Backend Development
-* 🐳 Docker & Redis
+* 🐳 Docker/CI&CD & Redis
 * ☁️ Cloud & Deployment
 
 ### Technologies
@@ -27,31 +27,24 @@ I enjoy learning by building real-world projects and improving my problem-solvin
 
 **Backend**
 
-`Node.js` `Express.js`  `Rest API`
+`Node.js` `Express.js`  `Rest API` ` JWT Authentication`
 
 **Databases**
 
 `MongoDB` `Redis` `MySQL`
 
-**Version Control**
+**Developer Tools**
 
-`Git` `Github`
+`Docker`, `Docker Compose`, `Git`, `GitHub`, `GitHub Actions`, `CI/CD(Continuous Integration and
+Deployment)`, `Nginx`, `Postman`, `Visual Studio Code`
 
 **DevOps & Deployment**
 
-`Docker` `AWS`
+`Docker` `AWS` `CI/CD`
 
 **AI / LLM**
 
 `LangChain` `LangGraph` `RAG`
-
-### 📌 What I'm Working On
-
-* Building full-stack applications
-* Exploring decision making AI-powered applications and agents
-* Learning backend architecture and scalability
-* Practicing DSA and competitive programming
-* Building Autonoums Agents
 
 ### 📊 GitHub
 
@@ -62,3 +55,4 @@ I use GitHub to document my learning, experiments, and projects.
 * [LinkedIn](https://linkedin.com/in/mauryachetan27)
 * [LeetCode](https://leetcode.com/u/Chetanmaurya/)
 * [GitHub](https://github.com/Chetan1maurya)
+* [Portofolio](https://portfolio-sigma-wine-59.vercel.app)
