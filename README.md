@@ -15,37 +15,6 @@ I enjoy learning by building real-world projects and improving my problem-solvin
 * 🐳 Docker/CI&CD & Redis
 * ☁️ Cloud & Deployment
 
-### Technologies
-
-**Languages**
-
-`C++` `JavaScript` `Python`
-
-**Frontend**
-
-`React` `Next` `HTML5` `CSS3` `Tailwind CSS`
-
-**Backend**
-
-`Node.js` `Express.js`  `Rest API` ` JWT Authentication`
-
-**Databases**
-
-`MongoDB` `Redis` `MySQL`
-
-**Developer Tools**
-
-`Docker`, `Docker Compose`, `Git`, `GitHub`, `GitHub Actions`, `CI/CD(Continuous Integration and
-Deployment)`, `Nginx`, `Postman`, `Visual Studio Code`
-
-**DevOps & Deployment**
-
-`Docker` `AWS` `CI/CD`
-
-**AI / LLM**
-
-`LangChain` `LangGraph` `RAG`
-
 ### 📊 GitHub
 
 I use GitHub to document my learning, experiments, and projects.
